@@ -68,14 +68,14 @@ equator                 0.4.2             rust-crate
 errno                   0.3.12            rust-crate                  
 exiftool                13.55-r0          apk                         
 fern                    0.7.1             rust-crate                  
-ffmpeg                  8.1.3-r0          apk                         
-ffmpeg-libavcodec       8.1.3-r0          apk                         
-ffmpeg-libavdevice      8.1.3-r0          apk                         
-ffmpeg-libavfilter      8.1.3-r0          apk                         
-ffmpeg-libavformat      8.1.3-r0          apk                         
-ffmpeg-libavutil        8.1.3-r0          apk                         
-ffmpeg-libswresample    8.1.3-r0          apk                         
-ffmpeg-libswscale       8.1.3-r0          apk                         
+ffmpeg                  8.1.4-r0          apk                         
+ffmpeg-libavcodec       8.1.4-r0          apk                         
+ffmpeg-libavdevice      8.1.4-r0          apk                         
+ffmpeg-libavfilter      8.1.4-r0          apk                         
+ffmpeg-libavformat      8.1.4-r0          apk                         
+ffmpeg-libavutil        8.1.4-r0          apk                         
+ffmpeg-libswresample    8.1.4-r0          apk                         
+ffmpeg-libswscale       8.1.4-r0          apk                         
 fftw-double-libs        3.3.11-r0         apk                         
 findutils               4.10.0-r1         apk                         
 fontconfig              2.17.1-r1         apk                         
@@ -92,14 +92,14 @@ glslang-libs            1.4.341.0-r0      apk
 graphite2               1.3.14-r6         apk                         
 harfbuzz                13.2.1-r0         apk                         
 hwdata-pci              0.408-r0          apk                         
-imagemagick             7.1.2.35-r0       apk                         
-imagemagick-heic        7.1.2.35-r0       apk                         
-imagemagick-jp2         7.1.2.35-r0       apk                         
-imagemagick-jpeg        7.1.2.35-r0       apk                         
-imagemagick-jxl         7.1.2.35-r0       apk                         
-imagemagick-libs        7.1.2.35-r0       apk                         
-imagemagick-tiff        7.1.2.35-r0       apk                         
-imagemagick-webp        7.1.2.35-r0       apk                         
+imagemagick             7.1.2.36-r0       apk                         
+imagemagick-heic        7.1.2.36-r0       apk                         
+imagemagick-jp2         7.1.2.36-r0       apk                         
+imagemagick-jpeg        7.1.2.36-r0       apk                         
+imagemagick-jxl         7.1.2.36-r0       apk                         
+imagemagick-libs        7.1.2.36-r0       apk                         
+imagemagick-tiff        7.1.2.36-r0       apk                         
+imagemagick-webp        7.1.2.36-r0       apk                         
 interpolate_name        0.2.4             rust-crate                  
 is_terminal_polyfill    1.70.1            rust-crate                  
 itertools               0.10.5            rust-crate                  
@@ -121,7 +121,7 @@ libbluray               1.4.0-r0          apk
 libbsd                  0.12.2-r0         apk                         
 libbz2                  1.0.8-r6          apk                         
 libc                    0.2.172           rust-crate  (+1 duplicate)  
-libcrypto3              3.5.9-r1          apk                         
+libcrypto3              3.5.10-r0         apk                         
 libcurl                 8.23.0-r0         apk                         
 libdav1d                1.5.3-r0          apk                         
 libde265                1.1.3-r0          apk                         
@@ -178,7 +178,7 @@ libsndfile              1.2.2-r2          apk
 libsodium               1.0.22-r0         apk                         
 libsrt                  1.5.3-r1          apk                         
 libssh                  0.12.2-r0         apk                         
-libssl3                 3.5.9-r1          apk                         
+libssl3                 3.5.10-r0         apk                         
 libstdc++               15.2.0-r5         apk                         
 libtheora               1.2.0-r1          apk                         
 libturbojpeg            3.1.3-r0          apk                         
@@ -227,7 +227,7 @@ ncurses-terminfo-base   6.6_p20260516-r0  apk
 netcat-openbsd          1.234.1-r0        apk                         
 new_debug_unreachable   1.0.6             rust-crate                  
 nghttp2-libs            1.70.0-r0         apk                         
-nginx                   1.30.8-r0         apk                         
+nginx                   1.30.8-r1         apk                         
 nom                     7.1.3             rust-crate                  
 nom                     8.0.0             rust-crate                  
 noop_proc_macro         0.3.0             rust-crate                  
@@ -242,7 +242,7 @@ numactl                 2.0.19-r0         apk
 once_cell               1.21.3            rust-crate                  
 oniguruma               6.9.10-r0         apk                         
 openjpeg                2.5.4-r2          apk                         
-openssl                 3.5.9-r1          apk                         
+openssl                 3.5.10-r0         apk                         
 opus                    1.6.1-r0          apk                         
 orc                     0.4.41-r0         apk                         
 paste                   1.0.15            rust-crate                  
@@ -302,7 +302,7 @@ scan_fmt                0.2.6             rust-crate
 scanelf                 1.3.9-r1          apk                         
 serd-libs               0.32.8-r0         apk                         
 shaderc                 2026.1-r0         apk                         
-shadow                  4.18.0-r1         apk                         
+shadow                  4.20.4-r0         apk                         
 signal-hook             0.3.18            rust-crate                  
 signal-hook-registry    1.4.5             rust-crate                  
 simd_helpers            0.1.0             rust-crate                  
@@ -344,4 +344,4 @@ zerocopy                0.8.25            rust-crate
 zimg                    3.0.6-r0          apk                         
 zix-libs                0.8.0-r0          apk                         
 zlib                    1.4-r0            apk                         
-zstd-libs               1.5.7-r2          apk                         
+zstd-libs               1.6.0-r1          apk                         
